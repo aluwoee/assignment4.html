@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 4 – Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body{background:#FAF3F3; font-family:'Segoe UI',sans-serif;}
+    footer{background:#A02334; color:white; text-align:center; padding:20px; margin-top:30px; border-top:5px solid #5C1A1B;}
+    h1,h2{color:#A02334;}
+    .card{border:none; border-radius:12px; box-shadow:0 6px 15px rgba(160,35,52,0.2);}
+    .sidebar{background:white; padding:20px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1);}
+    @media (min-width:768px){ h1{font-size:32px;} p{font-size:16px;} }
+    @media (min-width:1024px){ h1{font-size:40px;} p{font-size:18px;} }
+    body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: url('https://i.pinimg.com/736x/a0/f5/fa/a0f5fadefc5cebc4cafb758a38a5c9bb.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #2B2B2B;
+}
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark" style="background:#A02334; border-bottom:5px solid #5C1A1B;">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">MyPortfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About Me</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main -->
+  <div class="container mt-4">
+    <div class="row g-4">
+      <!-- Projects -->
+      <div class="col-lg-8">
+        <h1>My Projects</h1>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <div class="card p-3">
+              <h5 class="card-title">Assignment 2 – Web Basics</h5>
+              <p class="card-text">
+                In this assignment, I created my first simple web page using only HTML and CSS.  
+                I learned how to work with headings, paragraphs, and basic styling rules.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card p-3">
+              <h5 class="card-title">Assignment 3 – CSS Layouts</h5>
+              <p class="card-text">
+                This project was about advanced CSS: I practiced positioning, flexbox layouts, 
+                and made my web pages adapt to different screen sizes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Sidebar -->
+      <div class="col-lg-4">
+        <div class="sidebar">
+          <h2>About Me</h2>
+          <p>I am a student at Astana IT University, learning web development and design.</p>
+          <p>Email: <b>email@example.com</b></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>&copy; 2025 MyPortfolio – All rights reserved</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
